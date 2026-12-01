@@ -29,6 +29,10 @@ dev = [
     "ruff>=0.17.6",
 ]
 
+[tool.uv]
+# Match Dependabot's 7-day cooldown for every relock, not only Dependabot's.
+exclude-newer = "7 days"
+
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
